@@ -1,0 +1,15 @@
+{
+  "name": "yearguard",
+  "owner": {
+    "name": "Rulestamp",
+    "email": "support@getreadystack.com"
+  },
+  "plugins": [
+    {
+      "name": "yearguard",
+      "source": "./yearguard",
+      "description": "\"Make the January one from this.\" YearGuard finds what was right in December and isn't now, before the paper goes out: minimum wage, wage base, 1099 lines, VAT on holiday flats, late interest, filing days. United States, Germany, Spain, Brazil and Japan, each number with its official page and the day it was read."
+    }
+  ],
+  "description": "YearGuard: 2027 numbers for pay slips and invoices"
+}

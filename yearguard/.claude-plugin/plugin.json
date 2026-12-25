@@ -1,0 +1,26 @@
+{
+  "name": "yearguard",
+  "displayName": "YearGuard: 2027 numbers for pay slips and invoices",
+  "version": "1.0.0",
+  "description": "\"Make the January one from this.\" YearGuard finds what was right in December and isn't now, before the paper goes out: minimum wage, wage base, 1099 lines, VAT on holiday flats, late interest, filing days. United States, Germany, Spain, Brazil and Japan, each number with its official page and the day it was read.",
+  "author": {
+    "name": "Rulestamp",
+    "email": "support@getreadystack.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "2027",
+    "payroll",
+    "pay slip",
+    "invoice",
+    "minimum wage",
+    "1099",
+    "deadlines",
+    "small business",
+    "bookkeeping"
+  ],
+  "repository": "https://github.com/jmshinhwa/yearguard",
+  "documentationUrl": "https://github.com/jmshinhwa/yearguard#readme",
+  "privacyPolicyUrl": "https://github.com/jmshinhwa/yearguard/blob/main/yearguard/PRIVACY.md",
+  "supportUrl": "https://github.com/jmshinhwa/yearguard/issues"
+}
